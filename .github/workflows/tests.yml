@@ -48,7 +48,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt -r trial-requirements.txt
-          python -m pip install -e . --no-deps --no-build-isolation
+          python -m pip install -e . --no-deps
 
       - name: Run full unittest suite
         run: python -m unittest discover -s tests -v

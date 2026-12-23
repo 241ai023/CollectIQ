@@ -21,7 +21,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt -r trial-requirements.txt pyinstaller==6.22.3 pillow
-          python -m pip install -e . --no-deps --no-build-isolation
+          python -m pip install -e . --no-deps
 
       - name: Build standalone executable and run offline verification
         run: python scripts/build_app.py
