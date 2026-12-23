@@ -1,0 +1,1 @@
+"""CollectIQ automated test suite."""

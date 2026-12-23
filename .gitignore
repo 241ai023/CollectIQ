@@ -1,0 +1,68 @@
+# Virtual environments
+.venv/
+.buildenv/
+venv/
+env/
+
+# Python bytecode & packaging caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build & distribution outputs
+/build/
+/dist/
+/release/
+*.spec
+CollectIQ-check.log
+
+# Local databases & private backups
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+before-*.sqlite
+backups/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Private recordings & user-uploaded documents (keep bundled synthetic demos)
+recordings/
+uploads/
+private/
+*.wav
+!src/collectiq/resources/demo_audio/*.wav
+*.pdf
+!src/collectiq/resources/samples/*.pdf
+!docs/examples/CollectIQ-demo.pdf
+*.xlsx
+!docs/examples/CollectIQ-demo.xlsx
+*.csv
+
+# Generated logs & temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

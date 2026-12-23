@@ -1,0 +1,24 @@
+{
+  "counts": [
+    312,
+    49,
+    98
+  ],
+  "cuts": [
+    "2026-10-02",
+    "2026-10-23"
+  ],
+  "epoch": 188,
+  "lstm": {
+    "delay_mae_days": 1.118,
+    "late_accuracy": 0.898,
+    "brier": 0.0645,
+    "first_payment_mae_inr": 1381.0
+  },
+  "baseline": {
+    "delay_mae_days": 1.061,
+    "late_accuracy": 0.837,
+    "brier": 0.0935,
+    "first_payment_mae_inr": 1153.06
+  }
+}

@@ -1,0 +1,34 @@
+name: Build Windows Executable
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    name: PyInstaller Windows x64 Build
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 (x64)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: x64
+
+      - name: Install dependencies and build tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt -r trial-requirements.txt pyinstaller==6.22.3 pillow
+          python -m pip install -e . --no-deps --no-build-isolation
+
+      - name: Build standalone executable and run offline verification
+        run: python scripts/build_app.py
+
+      - name: Upload portable build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CollectIQ-windows-x64
+          path: dist/CollectIQ
+          retention-days: 7

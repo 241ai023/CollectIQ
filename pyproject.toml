@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "collectiq"
+version = "1.0.0rc1"
+description = "AI-Based Debtor Payment Prediction and Proactive Collection System"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Shafan Z." },
+]
+keywords = [
+    "accounts-receivable",
+    "collections",
+    "lstm",
+    "pyside6",
+    "sqlite",
+    "payment-prediction",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: Education",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "PySide6-Essentials==6.8.3",
+    "argon2-cffi==25.1.0",
+    "pdfplumber==0.11.9",
+    "pypdfium2==5.13.0",
+    "reportlab==4.4.10",
+    "numpy==2.3.5",
+    "espeakng-loader==0.2.4",
+    "pywin32==311; sys_platform == 'win32'",
+    "openpyxl==3.1.5",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch==2.6.0",
+]
+trial = [
+    "twilio==9.14.1",
+    "Flask>=3.1,<4",
+    "waitress>=3,<4",
+]
+build = [
+    "pyinstaller==6.22.3",
+    "pillow>=10",
+]
+dev = [
+    "ruff>=0.6",
+]
+
+[project.scripts]
+collectiq = "collectiq.launcher:cli"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+collectiq = [
+    "resources/models/*.npz",
+    "resources/models/*.json",
+    "resources/icons/*.ico",
+    "resources/demo_audio/*.wav",
+    "resources/samples/*.pdf",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts"]
+extend-exclude = [".buildenv", ".venv", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
