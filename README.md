@@ -9,7 +9,7 @@
 *Predict Payments. Prioritize Collections. Improve Cash Flow.*
 
 ![Version](https://img.shields.io/badge/version-v1.0.0--rc.1-00796e)
-![Tests](https://github.com/241ai023/CollectIQ/actions/workflows/tests.yml/badge.svg)
+![Tests](https://github.com/by-shafan/CollectIQ/actions/workflows/tests.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/UI-PySide6-41cd52?logo=qt&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-SQLite-003b57?logo=sqlite&logoColor=white)
@@ -17,7 +17,7 @@
 ![Training](https://img.shields.io/badge/Training-PyTorch%20(optional)-ee4c2c?logo=pytorch&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078d4?logo=windows&logoColor=white)
 
-**Author:** Shafan Z. · **Repository:** [github.com/241ai023/CollectIQ](https://github.com/241ai023/CollectIQ)
+**Author:** Shafan Z. · **Repository:** [github.com/by-shafan/CollectIQ](https://github.com/by-shafan/CollectIQ)
 
 </div>
 
@@ -27,7 +27,7 @@
 
 CollectIQ helps you see which invoices are unpaid, estimate when payment might arrive and choose which customer to follow up with first. In this walkthrough you’ll import fictional invoices, check why Trader C ranks first, listen to a reminder and save a report.
 
-**[Download CollectIQ for Windows x64](https://github.com/241ai023/CollectIQ/releases/download/v1.0.0-rc.1/CollectIQ-v1.0.0-rc.1-Windows-x64.zip)** · [Release files and checksums](https://github.com/241ai023/CollectIQ/releases/tag/v1.0.0-rc.1) · [Printable user manual (PDF)](https://github.com/241ai023/CollectIQ/releases/download/v1.0.0-rc.1/CollectIQ-User-Manual.pdf)
+**[Download CollectIQ for Windows x64](https://github.com/by-shafan/CollectIQ/releases/download/v1.0.0-rc.1/CollectIQ-v1.0.0-rc.1-Windows-x64.zip)** · [Release files and checksums](https://github.com/by-shafan/CollectIQ/releases/tag/v1.0.0-rc.1) · [Printable user manual (PDF)](https://github.com/by-shafan/CollectIQ/releases/download/v1.0.0-rc.1/CollectIQ-User-Manual.pdf)
 
 > [!IMPORTANT]
 > **v1.0 RC1 is an academic prerelease.** Use the included fictional data. The app stores files locally without encryption. Keep real customer information out of this demo. The walkthrough makes no phone calls.
@@ -38,7 +38,7 @@ CollectIQ helps you see which invoices are unpaid, estimate when payment might a
 
 You need **Windows 10 or 11 (64-bit x64)**. To check, open **Settings → System → About** and look at **System type**. The portable app includes Python and the sample files. After downloading, you can complete the walkthrough offline without a GitHub account, API key or separate database.
 
-1. Click **Download CollectIQ for Windows x64** above. Alternatively, open the [release page](https://github.com/241ai023/CollectIQ/releases/tag/v1.0.0-rc.1), expand **Assets** and select **CollectIQ-v1.0.0-rc.1-Windows-x64.zip**. The two **Source code** archives are for developers and do not contain the Windows app.
+1. Click **Download CollectIQ for Windows x64** above. Alternatively, open the [release page](https://github.com/by-shafan/CollectIQ/releases/tag/v1.0.0-rc.1), expand **Assets** and select **CollectIQ-v1.0.0-rc.1-Windows-x64.zip**. The two **Source code** archives are for developers and do not contain the Windows app.
 2. Open **File Explorer → Downloads**. Right-click the ZIP, choose **Extract All**, select a folder you can find again and click **Extract**. Wait for extraction to finish.
 3. Open the extracted **CollectIQ** folder. You should see **CollectIQ.exe** (shown as **CollectIQ** if extensions are hidden) and **_internal**. Keep them together. Opening the app from inside the ZIP or copying the executable alone can cause startup errors.
 4. Double-click **CollectIQ.exe**. The account screen should open. This is a portable installation, so there is no setup wizard. For quicker access, right-click the executable and choose **Show more options → Send to → Desktop (create shortcut)** on Windows 11, or **Send to** on Windows 10.
@@ -47,7 +47,7 @@ You need **Windows 10 or 11 (64-bit x64)**. To check, open **Settings → System
 <details>
 <summary>Windows shows a warning or you want to check the download</summary>
 
-This build is unsigned. Confirm you downloaded it from **241ai023/CollectIQ**. Open PowerShell in the folder containing the ZIP and run:
+This build is unsigned. Confirm you downloaded it from **by-shafan/CollectIQ**. Open PowerShell in the folder containing the ZIP and run:
 
 ```powershell
 Get-FileHash .\CollectIQ-v1.0.0-rc.1-Windows-x64.zip -Algorithm SHA256
@@ -183,7 +183,7 @@ C      C-100   2026-12-22 2026-12-24 2026-12-24 80000  0    -
 - Use YYYY-MM-DD. **Original** is the first due date and **Due** is the current one. Both must be on or after **Issued**. Future issue and payment dates fail validation.
 - Enter whole rupees without currency symbols or commas. Amount must be positive. Paid must be between zero and Amount. Use a dash for **PaidOn** when unpaid, otherwise use the payment date between issue and today.
 
-Still stuck? [Open an issue](https://github.com/241ai023/CollectIQ/issues/new/choose) with the version, Windows edition, steps and error text. Remove personal information and never attach a database or credentials.
+Still stuck? [Open an issue](https://github.com/by-shafan/CollectIQ/issues/new/choose) with the version, Windows edition, steps and error text. Remove personal information and never attach a database or credentials.
 
 ---
 
@@ -387,7 +387,7 @@ CollectIQ/
 For the portable Windows download, follow the [user manual](#user-manual). To work with the code, install Git and 64-bit Python 3.12 with the Windows Python launcher. Open PowerShell in a writable folder and run:
 
 ```powershell
-git clone https://github.com/241ai023/CollectIQ.git
+git clone https://github.com/by-shafan/CollectIQ.git
 cd CollectIQ
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt -r trial-requirements.txt
@@ -465,6 +465,6 @@ Contributions, bug reports, and architecture feedback are welcome. Please read [
 ## Author Information
 
 **Shafan Z.**
-Repository: [https://github.com/241ai023/CollectIQ](https://github.com/241ai023/CollectIQ)
+Repository: [https://github.com/by-shafan/CollectIQ](https://github.com/by-shafan/CollectIQ)
 Project: *CollectIQ — AI-Based Debtor Payment Prediction and Proactive Collection System*
 Version: `v1.0.0-rc.1` (`v1.0 RC1`)
